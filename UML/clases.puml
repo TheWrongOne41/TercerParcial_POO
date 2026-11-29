@@ -27,7 +27,18 @@ class Motocicleta {
     - tarifa: double
     + calcularTarifa()
 }
+interface GestionArchivos{
+    + guardar(String ruta)
+    + cargar(String ruta)
+}
+class Estacionamiento{
+    - vehiculos: HashMap<String,Vehiculo>
+    - mensajes: StringBuild
+    + cargar(String ruta) 
+    + guardar(String ruta)
+}
 
 Vehiculo <|-- Automovil
 Vehiculo <|-- Motocicleta
+GestionArchivos <|-- Estacionamiento
 @enduml
