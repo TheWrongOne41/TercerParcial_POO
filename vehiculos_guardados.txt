@@ -1,0 +1,5 @@
+Automovil;DEF789;Nissan;Versa;3
+Motocicleta;XYZ456;Honda;CBR;2
+Motocicleta;OPE322;Mitsubishi;Lancer;10
+Motocicleta;GHI123;Yamaha;FZ;4
+Automovil;ABC123;Toyota;Corolla;1
