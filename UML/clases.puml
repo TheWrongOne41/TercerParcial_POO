@@ -2,16 +2,30 @@
 abstract class Vehiculo {
     - placas: String
     - marca: String
+    - modelo: String
+    - numeroCajon: int
     + getPlacas(): String
+    + getMarca(): String
+    + getModelo(): String
+    + getNumeroCajon(): String
 }
 
-class Automovil {
+class Automovil {    
+    - placas: String
+    - marca: String
     - modelo: String
-    - numeroPuertas: int
+    - numeroCajon: int
+    - tarifa: double
+    + calcularTarifa()
 }
 
 class Motocicleta {
-    - cilindrada: int
+    - placas: String
+    - marca: String
+    - modelo: String
+    - numeroCajon: int
+    - tarifa: double
+    + calcularTarifa()
 }
 
 Vehiculo <|-- Automovil
