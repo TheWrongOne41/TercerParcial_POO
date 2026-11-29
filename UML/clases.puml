@@ -1,0 +1,19 @@
+@startuml
+abstract class Vehiculo {
+    - placas: String
+    - marca: String
+    + getPlacas(): String
+}
+
+class Automovil {
+    - modelo: String
+    - numeroPuertas: int
+}
+
+class Motocicleta {
+    - cilindrada: int
+}
+
+Vehiculo <|-- Automovil
+Vehiculo <|-- Motocicleta
+@enduml
